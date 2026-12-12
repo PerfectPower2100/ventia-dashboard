@@ -1,0 +1,7 @@
+# only the encrypted index.html is ever published
+*
+!index.html
+!luke.html
+!.nojekyll
+!robots.txt
+!.gitignore
